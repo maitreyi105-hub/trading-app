@@ -1,0 +1,297 @@
+/* --------------------------------------------------
+              MAIN LAYOUT
+-------------------------------------------------- */
+.main-container {
+  display: flex;
+  background: white;
+}
+
+/* RIGHT SIDE CONTENT */
+.content {
+  margin-left: 110px;
+  padding: 40px 60px;
+  width: 100%;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #387478;
+}
+
+.page-subtitle {
+  margin-top: 5px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* --------------------------------------------------
+              INPUT GRID (Ticker + Date)
+-------------------------------------------------- */
+.input-grid {
+  display: flex;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.input-box label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.input-box input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Error under ticker */
+.error-text {
+  margin-top: 10px;
+  color: #d64646;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* --------------------------------------------------
+              RISK SELECTION BUTTONS
+-------------------------------------------------- */
+.section-title {
+  margin-left: -1040px;
+  margin-top: 35px;
+  font-size: 16px;
+  color: #191b1b;
+}
+
+.risk-grid {
+  display: flex;
+  gap: 16px;
+  margin-top: 1px;
+}
+
+.risk-card {
+  padding: 12px 18px;
+  background: #f2f2f2;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid transparent;
+  text-align: center;
+  margin-top: -20px;
+  min-width: 120px;
+  font-weight: 600;
+}
+
+.risk-card:hover {
+  background: #e6e6e6;
+}
+
+.risk-card.active {
+  background: #d4eae8;
+  border: 2px solid #387478;
+}
+
+/* --------------------------------------------------
+                  GENERATE BUTTON
+-------------------------------------------------- */
+.generate-btn {
+  margin-top: 30px;
+  padding: 14px 20px;
+  background: #387478;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  opacity: 0.85;
+}
+
+/* --------------------------------------------------
+                    CARD BLOCKS
+-------------------------------------------------- */
+.card {
+  background: #f7f7f7;
+  padding: 25px;
+  border-radius: 14px;
+  margin-top: 30px;
+  border: 1px solid #e0e0e0;
+  position: relative;
+}
+
+.card h3 {
+  color: #387478;
+  margin-bottom: 12px;
+}
+
+/* DECISION TAGS */
+.tag {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+.tag.buy {
+  background-color: #4caf50;
+}
+
+.tag.sell {
+  background-color: #d64646;
+}
+
+.tag.hold {
+  background-color: #2f73d9;
+}
+
+/* --------------------------------------------------
+                FULL REPORT SECTION
+-------------------------------------------------- */
+.full-report-block {
+  font-size: 14px;
+  white-space: pre-wrap;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  overflow-x: auto;
+  max-height: 300px;
+}
+
+/* --------------------------------------------------
+                 PDF DOWNLOAD AREA
+-------------------------------------------------- */
+.pdf-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdf-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.view-btn,
+.download-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: #d4eae8;
+  color: #387478;
+}
+
+.download-btn {
+  background: #387478;
+  color: white;
+}
+
+/* --------------------------------------------------
+          FULL SCREEN LOADING OVERLAY
+-------------------------------------------------- */
+.inline-loader {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.small-loader-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid #387478;
+  border-top-color: transparent;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.inline-loader p {
+  font-size: 14px;
+  color: #387478;
+  font-weight: 600;
+}
+
+/* --------------------------------------------------
+            AGENT PIPELINE TRACKER
+-------------------------------------------------- */
+.agent-tracker {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agent-row {
+  background: #ececec;
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+}
+
+.agent-row span:first-child {
+  font-weight: 600;
+  color: #333;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+}
+
+/* Status colors */
+.status-badge.pending {
+  background: #9e9e9e;
+}
+
+.status-badge.processing {
+  background: #387478;
+}
+
+.status-badge.completed {
+  background: #4caf50;
+}
+
+.status-badge.failed {
+  background: #d64646;
+}
+
+
+.disclaimer {
+  background: #fff8e1;
+  padding: 12px 16px;
+  border-left: 4px solid #ff9800;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+

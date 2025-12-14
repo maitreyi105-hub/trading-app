@@ -1,0 +1,310 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Poppins", sans-serif;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+/* WRAPPER */
+.home-wrapper {
+  width: 100%;
+}
+
+/* ===========================
+       HEADER
+=========================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 26px 80px;
+  background: #f1f3f5;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.site-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #090909;
+}
+
+.nav-links {
+  display: flex;
+  gap: 34px;
+}
+
+.nav-links a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #18181a;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #387478;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ===========================
+       HERO SECTION
+=========================== */
+.hero-section {
+  display: flex;
+  background-color: #d3e6e6;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+  gap: 60px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.2;
+}
+.hero-statements{
+  margin-top: 20px;
+  font-size: 30px;
+}
+.hero-statement {
+  margin-top: 20px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hero-description {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 450;
+  color: #475569;
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+
+.hero-text p {
+  color: #000000;
+  margin-top: 16px;
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+/* BUTTON */
+.google-btn {
+  margin-top: 30px;
+  padding: 14px 34px;
+  background: #387478;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(56, 116, 120, 0.25);
+}
+
+.google-btn:hover {
+  background: #2d5e61;
+  box-shadow: 0 6px 18px rgba(56, 116, 120, 0.35);
+}
+
+/* ===========================
+       ABOUT SECTION
+=========================== */
+.about-section {
+  margin-top: -42px;
+  padding: 100px 100px;
+  background: #eeeeec;
+  text-align: center;
+}
+.about-section h2 {
+  font-size: 32px;
+
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #475569;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px;
+}
+
+/* ===========================
+       FEATURES SECTION
+=========================== */
+.features-section {
+  padding: 100px 100px;
+  background: #d3e6e6;
+  align-items: center;
+  text-align: center;
+}
+
+.features-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.features-section ul {
+  margin-top: 16px;
+  padding-left: 20px;
+}
+
+.features-section li {
+  font-size: 17px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* ===========================
+        FAQ SECTION
+=========================== */
+
+.faq-section {
+  padding: 120px 100px;
+  align-items: center;
+  text-align: center;
+  background: #f5f6f7;
+  margin-bottom: -50px;
+}
+
+.faq-heading {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #0f172a;
+  margin-left: auto;
+}
+
+/* FAQ Layout → side-by-side */
+.intro-faq-cards {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-left: 140px;
+  margin-right: 40px;
+}
+
+/* FAQ CARD (non overlapping) */
+.intro-faq-card {
+  width: 330px;
+  background: #ffffff;
+  padding: 26px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover animation (subtle) */
+.intro-faq-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* QUESTION */
+.intro-faq-question {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+/* ANSWER (always visible – no collapse) */
+.intro-faq-answer {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.7;
+  opacity: 1;
+  max-height: none;
+  margin-top: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .intro-faq-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .intro-faq-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* ===========================
+       FOOTER
+=========================== */
+/* ===========================
+         SIMPLE FOOTER
+=========================== */
+.footer {
+  background:#ffffff;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 10px;
+}
+
+.footer-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.footer-sub {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+
+/* ===========================
+       RESPONSIVE DESIGN
+=========================== */
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .intro-faq-cards {
+    margin: auto;
+    transform: scale(0.9);
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
